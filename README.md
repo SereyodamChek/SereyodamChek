@@ -189,7 +189,7 @@
     </tr>
     <tr>
       <td align="center">
-        <img src="https://ecolepauldubrule.org/wp-content/uploads/2024/05/ABA_Logo.png" width="140" height="50" style="object-fit: contain;">
+        <img src="https://ibccambodia.com/wp-content/uploads/2023/09/ABA-Logo-Secondary.png"  width="140" height="50" style="object-fit: contain;">
         <br>
         <sub>ABA BANK</sub>
       </td>
