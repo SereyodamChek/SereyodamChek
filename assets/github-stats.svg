@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="GitHub statistics">
+<title>GitHub statistics</title>
+<rect x="1" y="1" width="398" height="198" rx="14" fill="#18181b" stroke="#3f3f46"/>
+<g font-family="system-ui, sans-serif">
+<text x="22" y="33" font-size="20" font-weight="600" fill="#fafafa">GitHub statistics</text>
+<text x="22" y="57" font-size="13" fill="#a1a1aa">Public, non-fork repositories</text>
+<text x="22" y="88" font-size="14" fill="#e4e4e7">Public repositories</text>
+<text x="378" y="88" text-anchor="end" font-size="14" fill="#fafafa">45</text>
+<text x="22" y="113" font-size="14" fill="#e4e4e7">Stars earned</text>
+<text x="378" y="113" text-anchor="end" font-size="14" fill="#fafafa">89</text>
+<text x="22" y="138" font-size="14" fill="#e4e4e7">Forks received</text>
+<text x="378" y="138" text-anchor="end" font-size="14" fill="#fafafa">5</text>
+<text x="22" y="163" font-size="14" fill="#e4e4e7">Followers</text>
+<text x="378" y="163" text-anchor="end" font-size="14" fill="#fafafa">21</text>
+</g>
+</svg>
