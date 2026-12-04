@@ -53,7 +53,7 @@ Battambang, Cambodia
 
 </div>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                     ABOUT ME                       -->
@@ -71,7 +71,7 @@ My core skills include IT support, systems administration, cybersecurity fundame
 
 I'm currently pursuing a **Master's in Cybersecurity at CADT**, with a mission to provide reliable, secure systems.
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                     WHAT I DO                      -->
@@ -138,7 +138,7 @@ I build web and mobile applications, code, and infrastructure that support organ
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                CAREER & EXPERIENCE                 -->
@@ -197,7 +197,7 @@ I build web and mobile applications, code, and infrastructure that support organ
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                     MY WORK                        -->
@@ -300,7 +300,7 @@ Tech Stack
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                   CERTIFICATES                     -->
@@ -646,7 +646,7 @@ Guilin University of Electronic Technology
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                     EDUCATION                      -->
@@ -737,7 +737,7 @@ Science
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                  GITHUB ANALYTICS                  -->
@@ -747,9 +747,11 @@ Science
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=SereyodamChek&show_icons=true&hide_border=true&bg_color=00000000&title_color=71717a&icon_color=71717a&text_color=71717a" width="49%" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=SereyodamChek&layout=compact&hide_border=true&bg_color=00000000&title_color=71717a&text_color=71717a&langs_count=8" width="40%" alt="Top languages"/>
+<p>
+  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/main/assets/github-stats.svg" width="46%" alt="GitHub statistics"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/main/assets/top-languages.svg" width="46%" alt="Top languages"/>
+</p>
 
 <br/><br/>
 
@@ -757,7 +759,7 @@ Science
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SereyodamChek&bg_color=transparent&color=71717a&line=71717a&point=a1a1aa&area=true&hide_border=true&hide_title=true" width="100%" alt="GitHub contribution graph"/>
+<p><a href="https://github.com/SereyodamChek">View my GitHub contribution calendar</a></p>
 
 <br/><br/>
 
@@ -769,7 +771,7 @@ Science
 
 </div>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--               FREQUENTLY ASKED QUESTIONS           -->
@@ -821,7 +823,7 @@ He is pursuing a Master's degree in Cybersecurity at the Cambodia Academy of Dig
 
 </details>
 
-<br/>
+<br/><br/>
 
 <!-- ================================================== -->
 <!--                     CONTACT                        -->
