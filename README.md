@@ -5,19 +5,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:27272a,100:09090b&height=6" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:52525b,100:09090b&height=65" width="100%" alt=""/>
 
-<br/><br/>
-
-<img src="https://github.com/SereyodamChek.png?size=400" width="140" alt="Portrait of Sereyodam Chek"/>
-
-<br/>
-
-<sub>HELLO! I'M</sub>
+<img src="https://github.com/SereyodamChek.png?size=400" width="104" alt="Portrait of Sereyodam Chek"/>
 
 <h1>SEREYODAM CHEK</h1>
 
-<h3>ចិ សិរីឧត្តម</h3>
+<p><b>ចិ សិរីឧត្តម</b></p>
 
 <p>
 Master’s Student in Cybersecurity at<br/>
@@ -53,8 +47,6 @@ Battambang, Cambodia
 
 </div>
 
-<br/><br/>
-
 <!-- ================================================== -->
 <!--                     ABOUT ME                       -->
 <!-- ================================================== -->
@@ -70,8 +62,6 @@ I work at the Department of Agriculture, Hunting, and Fisheries, managing docume
 My core skills include IT support, systems administration, cybersecurity fundamentals, and full-stack web and mobile development.
 
 I'm currently pursuing a **Master's in Cybersecurity at CADT**, with a mission to provide reliable, secure systems.
-
-<br/><br/>
 
 <!-- ================================================== -->
 <!--                     WHAT I DO                      -->
@@ -138,8 +128,6 @@ I build web and mobile applications, code, and infrastructure that support organ
 </tr>
 </table>
 
-<br/><br/>
-
 <!-- ================================================== -->
 <!--                CAREER & EXPERIENCE                 -->
 <!-- ================================================== -->
@@ -196,8 +184,6 @@ I build web and mobile applications, code, and infrastructure that support organ
 </td>
 </tr>
 </table>
-
-<br/><br/>
 
 <!-- ================================================== -->
 <!--                     MY WORK                        -->
@@ -299,8 +285,6 @@ Tech Stack
 </td>
 </tr>
 </table>
-
-<br/><br/>
 
 <!-- ================================================== -->
 <!--                   CERTIFICATES                     -->
@@ -646,8 +630,6 @@ Guilin University of Electronic Technology
 </tr>
 </table>
 
-<br/><br/>
-
 <!-- ================================================== -->
 <!--                     EDUCATION                      -->
 <!-- ================================================== -->
@@ -737,8 +719,6 @@ Science
 </tr>
 </table>
 
-<br/><br/>
-
 <!-- ================================================== -->
 <!--                  GITHUB ANALYTICS                  -->
 <!-- ================================================== -->
@@ -748,82 +728,38 @@ Science
 <div align="center">
 
 <p>
-  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/main/assets/github-stats.svg" width="46%" alt="GitHub statistics"/>
+  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/main/assets/github-stats.svg" width="39%" alt="GitHub statistics"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/main/assets/top-languages.svg" width="46%" alt="Top languages"/>
+  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/main/assets/top-languages.svg" width="39%" alt="Top languages"/>
 </p>
 
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=SereyodamChek&hide_border=true&background=00000000&ring=71717a&fire=71717a&currStreakLabel=71717a&sideLabels=71717a&dates=71717a&currStreakNum=71717a&sideNums=71717a" width="90%" alt="GitHub streak"/>
-
-<br/><br/>
-
-<p><a href="https://github.com/SereyodamChek">View my GitHub contribution calendar</a></p>
-
-<br/><br/>
+<p><img src="https://streak-stats.demolab.com?user=SereyodamChek&hide_border=true&background=00000000&ring=71717a&fire=71717a&currStreakLabel=71717a&sideLabels=71717a&dates=71717a&currStreakNum=71717a&sideNums=71717a" width="62%" alt="GitHub streak"/></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
+  <img src="https://raw.githubusercontent.com/SereyodamChek/SereyodamChek/output/github-contribution-grid-snake-dark.svg" width="78%" alt="Contribution animation"/>
 </picture>
 
-</div>
+<p><a href="https://github.com/SereyodamChek">Contribution calendar</a></p>
 
-<br/><br/>
+</div>
 
 <!-- ================================================== -->
 <!--               FREQUENTLY ASKED QUESTIONS           -->
 <!-- ================================================== -->
 
-## <img src="https://api.iconify.design/lucide/message-circle-question.svg?color=%2371717a" width="24" alt=""/> Questions About Chek Sereyodam
+## <img src="https://api.iconify.design/lucide/message-circle-question.svg?color=%2371717a" width="24" alt=""/> FAQ
 
 <details>
-<summary><b>Who is Chek Sereyodam?</b></summary>
-<br/>
+<summary>About me, my projects, and my studies</summary>
 
-Chek Sereyodam is a DevOps and Administrator Officer, full-stack developer, and founder of SievPhov and DS Digital Service, based in Battambang, Cambodia.
-
-</details>
-
-<details>
-<summary><b>What does Chek Sereyodam do?</b></summary>
-<br/>
-
-He works in systems administration, IT infrastructure, document management, data security, and full-stack web and mobile development.
+- **What do I do?** I'm a DevOps and Administrator Officer and full-stack developer in Battambang. I work on IT infrastructure, document systems, and data security.
+- **What is SievPhov?** A [digital bookshelf](https://www.sievphov.com/) for Cambodian textbooks, Khmer stories, and learning resources.
+- **What is DS Digital Service?** A [marketplace](https://www.dsdigitalservice.com/) for digital products, software services, and AI tools.
+- **Where do I study?** I'm pursuing a master's degree in cybersecurity at CADT.
 
 </details>
-
-<details>
-<summary><b>What is SievPhov?</b></summary>
-<br/>
-
-SievPhov is a digital bookshelf providing Cambodian textbooks, Khmer stories, and educational learning resources.
-
-Visit: https://www.sievphov.com/
-
-</details>
-
-<details>
-<summary><b>What is DS Digital Service?</b></summary>
-<br/>
-
-DS Digital Service is a digital marketplace focused on digital products, software services, and AI-powered tools.
-
-Visit: https://www.dsdigitalservice.com/
-
-</details>
-
-<details>
-<summary><b>Where does Chek Sereyodam study cybersecurity?</b></summary>
-<br/>
-
-He is pursuing a Master's degree in Cybersecurity at the Cambodia Academy of Digital Technology (CADT).
-
-</details>
-
-<br/><br/>
 
 <!-- ================================================== -->
 <!--                     CONTACT                        -->
@@ -831,60 +767,18 @@ He is pursuing a Master's degree in Cybersecurity at the Cambodia Academy of Dig
 
 ## <img src="https://api.iconify.design/lucide/mail.svg?color=%2371717a" width="24" alt=""/> Contact
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<p>
+  <img src="https://api.iconify.design/lucide/mail.svg?color=%2371717a" width="16" alt="Email"/> <a href="mailto:edu@cheksereyodam.com">Email</a>
+  &nbsp;·&nbsp; <img src="https://api.iconify.design/lucide/globe.svg?color=%2371717a" width="16" alt="Website"/> <a href="https://www.cheksereyodam.com/">Portfolio</a>
+  &nbsp;·&nbsp; <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2371717a" width="16" alt="Location"/> Battambang, Cambodia
+</p>
 
-<h3>Connect</h3>
-
-<img src="https://api.iconify.design/lucide/mail.svg?color=%2371717a" width="18" alt="Email"/>
-
-<a href="mailto:edu@cheksereyodam.com">
-edu@cheksereyodam.com
-</a>
-
-<br/><br/>
-
-<img src="https://api.iconify.design/lucide/globe.svg?color=%2371717a" width="18" alt="Website"/>
-
-<a href="https://www.cheksereyodam.com/">
-cheksereyodam.com
-</a>
-
-<br/><br/>
-
-<img src="https://api.iconify.design/lucide/map-pin.svg?color=%2371717a" width="18" alt="Location"/>
-
-Battambang, Cambodia
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Social</h3>
-
-<a href="https://github.com/SereyodamChek">
-<img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" alt="GitHub"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sereyodam-chek">
-<img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="40" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://www.instagram.com/chek_sereyodam/">
-<img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="40" alt="Instagram"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.cheksereyodam.com/">
-<img src="https://img.shields.io/badge/All_Social_Links-18181B?style=flat-square&logo=linktree&logoColor=white" alt="All social links"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<br/><br/>
+<p>
+  <a href="https://github.com/SereyodamChek"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="24" alt="GitHub"/></a>
+  &nbsp; <a href="https://www.linkedin.com/in/sereyodam-chek"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="24" alt="LinkedIn"/></a>
+  &nbsp; <a href="https://www.instagram.com/chek_sereyodam/"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="24" alt="Instagram"/></a>
+  &nbsp; <a href="https://www.cheksereyodam.com/"><img src="https://img.shields.io/badge/All_Social_Links-18181B?style=flat-square&logo=linktree&logoColor=white" alt="All social links"/></a>
+</p>
 
 <!-- ================================================== -->
 <!--                      FOOTER                        -->
@@ -892,26 +786,9 @@ Battambang, Cambodia
 
 <div align="center">
 
-<img src="https://api.iconify.design/lucide/fingerprint.svg?color=%2371717a" width="38" alt="Signature"/>
+<img src="https://api.iconify.design/lucide/fingerprint.svg?color=%2371717a" width="20" alt="Signature"/>
+<sub>© 2026 Sereyodam Chek · ចិ សិរីឧត្តម</sub>
 
-<br/><br/>
-
-<sub>DESIGNED AND DEVELOPED BY</sub>
-
-<h2>SEREYODAM CHEK</h2>
-
-<p>ចិ សិរីឧត្តម</p>
-
-<a href="https://www.cheksereyodam.com/">
-cheksereyodam.com
-</a>
-
-<br/><br/>
-
-<sub>© 2026 Sereyodam Chek</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:27272a,100:09090b&height=6&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:52525b,100:09090b&height=65&section=footer" width="100%" alt=""/>
 
 </div>
