@@ -1,0 +1,118 @@
+name: Generate profile cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: main
+      - name: Generate SVGs from GitHub public data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from collections import Counter
+          from html import escape
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from xml.etree import ElementTree
+
+          owner = os.environ["GITHUB_REPOSITORY_OWNER"]
+          api = "https://api.github.com"
+          headers = {
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json",
+          }
+
+          def get(path):
+              with urlopen(Request(api + path, headers=headers), timeout=30) as response:
+                  return json.load(response)
+
+          user = get(f"/users/{owner}")
+          repos = []
+          page = 1
+          while True:
+              batch = get(f"/users/{owner}/repos?type=owner&per_page=100&page={page}")
+              repos.extend(repo for repo in batch if not repo["fork"] and not repo["private"])
+              if len(batch) < 100:
+                  break
+              page += 1
+
+          languages = Counter()
+          for repo in repos:
+              if repo["language"]:
+                  languages.update(get(f"/repos/{repo['full_name']}/languages"))
+
+          def svg(title, subtitle, rows):
+              height = 100 + 25 * len(rows)
+              lines = [
+                  f'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="{height}" '
+                  f'viewBox="0 0 400 {height}" role="img" aria-label="{escape(title, quote=True)}">',
+                  f'<title>{escape(title)}</title>',
+                  f'<rect x="1" y="1" width="398" height="{height - 2}" rx="14" '
+                  'fill="#18181b" stroke="#3f3f46"/>',
+                  '<g font-family="system-ui, sans-serif">',
+                  f'<text x="22" y="33" font-size="20" font-weight="600" fill="#fafafa">{escape(title)}</text>',
+                  f'<text x="22" y="57" font-size="13" fill="#a1a1aa">{escape(subtitle)}</text>',
+              ]
+              for index, (label, value) in enumerate(rows):
+                  y = 88 + 25 * index
+                  lines.append(f'<text x="22" y="{y}" font-size="14" fill="#e4e4e7">{escape(label)}</text>')
+                  lines.append(
+                      f'<text x="378" y="{y}" text-anchor="end" font-size="14" '
+                      f'fill="#fafafa">{escape(value)}</text>'
+                  )
+              return "\n".join(lines + ["</g>", "</svg>"]) + "\n"
+
+          stats = [
+              ("Public repositories", f"{len(repos):,}"),
+              ("Stars earned", f"{sum(repo['stargazers_count'] for repo in repos):,}"),
+              ("Forks received", f"{sum(repo['forks_count'] for repo in repos):,}"),
+              ("Followers", f"{user['followers']:,}"),
+          ]
+          total = languages.total()
+          top = [(name, f"{size / total:.1%}") for name, size in languages.most_common(8)]
+          cards = {
+              "github-stats.svg": svg("GitHub statistics", "Public, non-fork repositories", stats),
+              "top-languages.svg": svg("Top languages", "Share of code bytes in public, non-fork repositories",
+                                       top or [("No language data", "")]),
+          }
+          assets = Path("assets")
+          assets.mkdir(exist_ok=True)
+          for name, content in cards.items():
+              ElementTree.fromstring(content)
+              (assets / name).write_text(content, encoding="utf-8")
+          PY
+
+      - name: Publish updated SVGs
+        shell: bash
+        run: |
+          git add -- assets/github-stats.svg assets/top-languages.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile analytics cards'
+          git push origin HEAD:main
